@@ -8,7 +8,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ayush--rathi04-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-rathi04/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-ayushrathi47-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/ayushrathi47)
 [![Gmail](https://img.shields.io/badge/Email-rathiayush85%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rathiayush85@gmail.com)
-[![GitHub Followers](https://img.shields.io/github/followers/Ayush-Rathi85?style=for-the-badge&color=14B8A6&logo=github)](https://github.com/Ayush-Rathi85)
 
 </div>
 
@@ -67,20 +66,5 @@ I'm **Ayush Rathi**, a Data Scientist and AI/ML Engineer focused on bridging **c
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-</div>
-
----
-
-### GitHub Analytics
-
-<div align="center">
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Ayush-Rathi85&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=14B8A6&text_color=E2E8F0" alt="Ayush Rathi's GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush-Rathi85&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=E2E8F0" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Ayush-Rathi85&theme=tokyonight&hide_border=true&background=0D1117&ring=14B8A6&fire=2DD4BF&currStreakLabel=2DD4BF" alt="GitHub Streak" />
 
 </div>
