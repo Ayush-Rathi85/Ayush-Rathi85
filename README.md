@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Typing Banner -->
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Ayush+Rathi+%F0%9F%91%8B;Data+Scientist+%26+AI%2FML+Engineer;Building+Agentic+AI%2C+GraphRAG+%26+Production+ML" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Ayush+Rathi+%F0%9F%91%8B;Data+Scientist+%26+AI%2FML+Engineer;Building+Agentic+AI%2C+Forecasting+%26+Production+ML" alt="Typing SVG" />
 
 **M.Sc. Data Science · Manipal Academy of Higher Education**
 
@@ -15,10 +15,10 @@
 
 ### About Me
 
-I'm **Ayush Rathi**, a Data Scientist and AI/ML Engineer focused on bridging **classical machine learning & statistical modeling** with **modern LLM systems, Agentic workflows, and production RAG architectures**.
+I'm **Ayush Rathi**, a Data Scientist and AI/ML Engineer focused on bridging **classical machine learning, forecasting, & statistical modeling** with **modern LLM systems, Agentic workflows, and production RAG architectures**.
 
-- 🔭 **Currently building:** Multi-agent RAG pipelines, GraphRAG systems, GRPO/RL fine-tuning workflows, and MCP-powered developer tools.
-- 📊 **Core strengths:** End-to-end ML modeling, retrieval architecture (FAISS, Milvus, NetworkX), fast inference serving (FastAPI, LitServe, Groq), and interactive data storytelling (Plotly, Streamlit, Next.js).
+- 🔭 **Currently building:** Multi-agent RAG pipelines, GraphRAG systems, GRPO/RL fine-tuning workflows, and end-to-end analytics & risk modeling services.
+- 📊 **Core strengths:** Demand & time-series forecasting, credit/fraud risk modeling, SQL warehousing & BI, retrieval architecture (FAISS, Milvus, NetworkX), and fast inference serving (FastAPI, LitServe, Streamlit).
 - 🎓 **Education:** M.Sc. in Data Science, Manipal Academy of Higher Education.
 
 ---
@@ -43,10 +43,27 @@ I'm **Ayush Rathi**, a Data Scientist and AI/ML Engineer focused on bridging **c
 | [**PulseOps**](https://github.com/Ayush-Rathi85/pulseops-aiops-rca-copilot) | `FastAPI` · `Evidently` · `Streamlit` | Real-time anomaly detection, graph root-cause analysis (RCA), and drift monitoring copilot. |
 | [**EchoScribe**](https://github.com/Ayush-Rathi85/echoscribe-whisperx-studio) | `WhisperX` · `Gradio` · `Docker` | Speech-to-text transcription and speaker diarization studio packaged for deployment. |
 
-#### Data Science & Machine Learning Portfolio
+#### Forecasting, Risk Modeling & Deployed ML Services
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| [**26 DS & ML Notebooks**](https://github.com/Ayush-Rathi85/ds-ml-portfolio-notebooks) | `Python` · `Scikit-Learn` · `Plotly` · `SQLite3` | 26 executed end-to-end projects (classification, regression, clustering, time series, NLP, recommenders, SQL, & stats) featuring **282 interactive Plotly charts** and chart-level findings. |
+| [**Rossmann Demand & Newsvendor**](https://github.com/Ayush-Rathi85/rossmann_demand_forecasting_inventory) | `LightGBM` · `Optuna` · `Newsvendor` · `Streamlit` | 1,115-store 42-day rolling-origin demand forecasting (0.1292 RMSPE) and quantile stocking cutting simulated cost by 28.4%. |
+| [**Germany Day-Ahead Load Forecasting**](https://github.com/Ayush-Rathi85/germany_electricity_load_forecasting) | `LightGBM` · `Fourier-ARX` · `Diebold-Mariano` · `Streamlit` | 50,400-hour load + 5-city weather pipeline beating the official ENTSO-E TSO benchmark (1,279 vs. 1,562 MW MAE). |
+| [**Credit Risk WoE Scorecard**](https://github.com/Ayush-Rathi85/credit_risk_scorecard_default) | `WoE/IV` · `LightGBM` · `Fairness` · `Streamlit` | Monotonic 600-point PDO scorecard (KS 0.4128) + calibrated LightGBM challenger (Gini 0.5794) with fairness & EL cutoffs. |
+| [**FinTech Credit Default & Basel EL**](https://github.com/Ayush-Rathi85/fintech_credit_default_risk_analytics) | `Calibrated ML` · `TreeSHAP` · `SQLite` · `HTML` | Revolving statement-balance credit risk monitoring (AUC 0.7832) and calibrated Basel Expected Loss (NT$208.4M). |
+| [**Fraud Detection Microservice**](https://github.com/Ayush-Rathi85/fraud_detection_deployed_service) | `LightGBM` · `FastAPI` · `Docker` · `PSI/KS` | Real-time card fraud API (PR-AUC 0.7796, 5.45 ms median latency) with GitHub Actions CI and drift monitoring. |
+| [**CDC BRFSS Diabetes Stratification**](https://github.com/Ayush-Rathi85/brfss_diabetes_risk_stratification) | `Survey Weights` · `LightGBM` · `FastAPI` · `SQLite` | Survey-weighted (`_LLCPWT`) SDOH epidemiology across 441,934 adults and a FastAPI CDS `/score` endpoint. |
+
+#### SQL Warehouses, Experimentation & Business Analytics
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| [**Olist E-Commerce SQL Warehouse**](https://github.com/Ayush-Rathi85/olist_ecommerce_sql_powerbi) | `SQLite` · `30 SQL Queries` · `Power BI DAX` · `ETS` | 3-layer star schema over 99,441 orders (R$ 15.42M GMV), covering-index tuning (12.6x speedup), and 3M holdout forecast. |
+| [**Online Retail CLV & Telco Churn**](https://github.com/Ayush-Rathi85/online_retail_rfm_cohort_clv) | `RFM` · `Kaplan-Meier` · `Scikit-Learn` · `Tableau` | 1.07M-row retail cohort/Gini (0.741) analysis paired with survival-driven churn targeting ($136.8K expected profit). |
+| [**E-Commerce Cohort & CLV Mart**](https://github.com/Ayush-Rathi85/ecommerce_cohort_rfm_clv_analytics) | `SQLite` · `Random Forest` · `HistGB` · `HTML` | 6-table retail warehouse (£8.91M GMV, 37 countries) with temporal 90-day repeat-purchase & CLV models. |
+| [**Cookie Cats A/B & Bank Targeting**](https://github.com/Ayush-Rathi85/cookie_cats_ab_test_decision_memo) | `Bayesian A/B` · `A/A Sim` · `Logistic Regression` | Gate-placement experiment across 90,189 players (SRM, Holm-Bonferroni) + chronological telemarketing lift model. |
+| [**Banking Campaign ROI & Funnel**](https://github.com/Ayush-Rathi85/banking_campaign_roi_funnel_analytics) | `SQLite` · `Random Forest` · `TreeSHAP` · `HTML` | Chronological 80/20 campaign propensity warehouse (41,188 contacts) quantifying duration and macro regime leakage. |
+| [**Delhi NCR Air Quality & Forecast**](https://github.com/Ayush-Rathi85/delhi_ncr_air_quality_streamlit) | `Mann-Kendall` · `OLS` · `HistGB` · `Streamlit` | CPCB + Open-Meteo pipeline quantifying Diwali spikes (+68.3%), weather-adjusted lockdown drop (-44.6%), and PM2.5 forecasts. |
+| [**NSE Equity Warehouse & Quant Risk**](https://github.com/Ayush-Rathi85/nse_nifty50_automated_pipeline) | `SQLite Views` · `CAPM/VaR` · `Markowitz` · `GitHub CI` | Automated 40-stock + `^NSEI` warehouse (50,675 rows, `< 1e-9` DQ parity), 99% VaR/CVaR, OOS portfolios, and SMA backtests. |
+| [**26 DS & ML Notebooks**](https://github.com/Ayush-Rathi85/ds-ml-portfolio-notebooks) | `Python` · `Scikit-Learn` · `Plotly` · `SQLite3` | 26 executed end-to-end projects (classification, regression, clustering, time series, NLP, recommenders, SQL, & stats) featuring **282 interactive Plotly charts**. |
 
 ---
 
@@ -58,6 +75,7 @@ I'm **Ayush Rathi**, a Data Scientist and AI/ML Engineer focused on bridging **c
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
